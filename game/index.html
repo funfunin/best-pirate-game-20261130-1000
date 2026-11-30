@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SALT &amp; SOVEREIGN — a pirate game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0f3547; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #1d5a73; cursor: pointer; }
+  #foot { color: #f4e4c4; text-align: center; font-size: 13px; padding: 6px 0; opacity: 0.85; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="foot">SALT &amp; SOVEREIGN — an original pirate game. Keyboard and mouse. No network, no assets: all art drawn in code, all sounds synthesized.</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/sea.js"></script>
+<script src="src/wind.js"></script>
+<script src="src/ship.js"></script>
+<script src="src/cannons.js"></script>
+<script src="src/enemies.js"></script>
+<script src="src/chart.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
